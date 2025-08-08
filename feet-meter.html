@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function feetTometer(x){
+            return x*0.305;
+        }
+        function meterTofeet(x){
+            return x*3.279;
+        }
+        var feet=parseFloat(prompt("Enter the value in feet:"));
+        var meter=parseFloat(prompt("Enter the value in meter:"));
+        document.write(feet +" feet = "+ feetTometer(feet)+" meter.<br>");
+        document.write(meter +" meter = "+ meterTofeet(meter)+" feet.");
+    </script>
+</body>
+</html>
